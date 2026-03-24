@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Join Us</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="form-container">
+        <form method="POST">
+            <h2>Naya Account Banayein</h2>
+            
+            <label>Pura Naam</label>
+            <input type="text" name="name" placeholder="Apna naam likhein" required>
+            
+            <label>Email Address</label>
+            <input type="email" name="email" placeholder="Email ID daalein" required>
+            
+            <label>Password</label>
+            <input type="password" name="password" placeholder="Ek mazboot password" required>
+            
+            <button type="submit">Register Karein</button>
+            
+            <a href="/login">Pehle se account hai? Login karein</a>
+        </form>
+    </div>
+
+</body>
+</html>
